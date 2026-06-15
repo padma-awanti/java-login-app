@@ -518,7 +518,3 @@ mvn test
 
 ---
 
-## 🛠️ Author & Community
-
-This project is maintained by **[Harshhaa](https://github.com/NotHarshhaa)** 💡.
-Your feedback and contributions are welcome!
