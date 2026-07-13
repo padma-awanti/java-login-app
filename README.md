@@ -93,9 +93,9 @@ This project demonstrates the deployment of a production-grade Java web applicat
   sudo apt-get update
   sudo apt-get install git
 
-  # For macOS
-  brew install git
-  ```
+  
+
+
 
 ### 3. CI/CD Integration
 - **SonarCloud Account**
